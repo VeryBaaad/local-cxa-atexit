@@ -1,0 +1,16 @@
+[package]
+name = "local-cxa-atexit"
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0"
+description = "Private __cxa_atexit and __cxa_finalize hooks for Rust Zygisk modules"
+repository = "https://github.com/VeryBaaad/local-cxa-atexit"
+readme = "README.md"
+keywords = ["android", "zygisk", "cxx-abi"]
+categories = ["external-ffi-bindings", "os::android-apis"]
+
+[lib]
+crate-type = ["rlib"]
+
+[profile.release]
+panic = "abort"
